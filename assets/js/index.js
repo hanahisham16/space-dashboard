@@ -726,7 +726,6 @@ let massEarth =
       type = "Ice Giant";
       typeStyle = "background-color: #2C56A1; color: #bfdbfe;";
     }
-    console.log(planet.englishName, type, typeStyle);
     box += `<tr class="hover:bg-slate-800/30 ${planet.id === "terre" ? "bg-blue-500/5" : ""} transition-colors">
                       <td
                         class="px-4 md:px-6 py-3 md:py-4 sticky left-0 bg-slate-800 z-10"
